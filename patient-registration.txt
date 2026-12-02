@@ -1,0 +1,17 @@
+
+HOSPITAL MANAGEMENT SYSTEM
+
+PATIENT REGISTRATION MODULE
+
+Patient Details:
+1. Patient Name
+2. Age
+3. Gender
+4. Contact Number
+5. Address
+
+Features:
+- Register new patients.
+- Update patient information.
+- View patient details.
+- Generate patient ID.
